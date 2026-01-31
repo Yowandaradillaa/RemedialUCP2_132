@@ -4,7 +4,7 @@ import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewmodel.CreationExtras
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
-import com.example.myroom.BukuApp
+import com.example.remedialucp2.BukuApp
 
 object PenyediaViewModel {
     val Factory = viewModelFactory {
