@@ -1,3 +1,18 @@
 <resources>
-    <string name="app_name">RemedialUCP2</string>
+
+    <string name="app_name">Manajemen Buku Kampus</string>
+    <string name="entry_siswa">Tambah Buku Baru</string>
+    <string name="deskripsi_no_item">Koleksi buku kosong. Tekan tombol + untuk menambah data.</string>
+    <string name="nama">Judul Buku*</string>
+    <string name="alamat">Kategori Buku*</string>
+    <string name="telpon">ID Fisik Unik*</string>
+    <string name="required_field">* kolom wajib diisi</string>
+    <string name="btn_submit">Simpan ke Database</string>
+    <string name="nama1">Judul Buku :</string>
+    <string name="alamat1">Kategori :</string>
+    <string name="telpon1">ID Buku :</string>
+    <string name="status1">Status :</string>
+    <string name="penulis1">Penulis :</string>
+    <string name="gender1">Sub-Kategori :</string>
+
 </resources>
