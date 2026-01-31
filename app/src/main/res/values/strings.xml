@@ -14,5 +14,16 @@
     <string name="status1">Status :</string>
     <string name="penulis1">Penulis :</string>
     <string name="gender1">Sub-Kategori :</string>
-
+    <string name="detail_siswa">Detail Informasi Buku</string>
+    <string name="edit_siswa">Perbarui Data Buku</string>
+    <string name="back">Kembali</string>
+    <string name="yes">Ya, Lanjutkan</string>
+    <string name="no">Batalkan</string>
+    <string name="delete">Hapus Logis</string>
+    <string name="update">Perbarui</string>
+    <string name="attention">Peringatan Integritas</string>
+    <string name="tanya">Apakah Anda yakin ingin menghapus data ini secara logis (Soft Delete)?</string>
+    <string name="error_pinjam">Gagal: Kategori tidak bisa dihapus karena buku masih dipinjam!</string>
+    <string name="opsi_hapus_kat">Opsi Penghapusan Kategori :</string>
+    <string name="tanpa_kat">Pindahkan ke Tanpa Kategori</string>
 </resources>
