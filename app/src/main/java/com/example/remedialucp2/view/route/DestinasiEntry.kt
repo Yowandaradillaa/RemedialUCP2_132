@@ -1,2 +1,8 @@
 package com.example.remedialucp2.view.route
 
+import com.example.remedialucp2.R
+
+object DestinasiEntry : DestinasiNavigasi {
+    override val route = "item_entry"
+    override val titleRes = R.string.entry_siswa // Mengambil teks "Tambah Buku Baru" dari strings.xml
+}
